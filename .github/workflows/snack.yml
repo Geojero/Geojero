@@ -25,13 +25,7 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      # 👻 🚀 🧱 💣 💠 Arcade games
-      - name: Generate arcade games
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          games: "pacman,galaga,breakout,bomberman,minesweeper"
-
+     
       # Publish everything to the "output" branch
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
