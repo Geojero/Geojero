@@ -1,296 +1,299 @@
-<!-- Header with animated background -->
+<!-- Replace every GITHUB_USERNAME below with your actual GitHub username -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=George%20Jeron%20M&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Digital%20Creator%20%7C%20React%20Developer%20%7C%20Full-Stack%20Engineer&descAlignY=55&descAlign=50"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00E5A0&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+George+Jeron+M;Full+Stack+%7C+AI+%7C+React+Developer;I+build+LLM-powered+web+%26+mobile+apps;Chrome+Extensions+%2B+Generative+AI+%F0%9F%A4%96;Open+to+work+%E2%80%94+let's+build+something!" alt="Typing SVG" />
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=GITHUB_USERNAME&label=Profile%20Views&color=00e5a0&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/GITHUB_USERNAME?style=for-the-badge&logo=github&color=0d1117&labelColor=00e5a0)
+![Stars](https://img.shields.io/github/stars/GITHUB_USERNAME?style=for-the-badge&logo=github&color=0d1117&labelColor=00e5a0)
+
+[![Email](https://img.shields.io/badge/Email-georgejeron59@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:georgejeron59@gmail.com)
+[![Portfolio](https://img.shields.io/badge/FlexUI-Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://flex-ui-wine.vercel.app)
+
 </div>
 
-<!-- Animated typing effect -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&pause=1000&color=00D4FF&background=00000000&center=true&vCenter=true&width=1000&lines=Extension+Developer+%F0%9F%8E%A8;React+Specialist+%E2%9A%9B%EF%B8%8F;Full-Stack+Developer+%F0%9F%9A%80;AI+Integration+Expert+%F0%9F%A4%96;Problem+Solver+%F0%9F%A7%A9;Innovation+Driver+%F0%9F%92%A1" alt="Typing SVG" />
-</div>
+---
 
-<!-- Profile views and followers -->
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=Geojero&style=for-the-badge&color=00D4FF&labelColor=000000" alt="Profile Views"/> 
-  <img src="https://img.shields.io/github/followers/Geojero?style=for-the-badge&color=00D4FF&labelColor=000000" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/Geojero?style=for-the-badge&color=00D4FF&labelColor=000000" alt="Stars"/>
-</div>
+## 🧑‍💻 `whoami`
 
-<br>
-
-<!-- Animated divider -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🎯 Digital Identity
-
-<table align="center">
-<tr>
-<td width="50%">
-
-### 👨‍💻 Professional Profile
-```javascript
+```js
 const george = {
-    name: "George Jeron M",
-    role: "Digital Creator & React Developer",
-    location: "Hyderabad 🇮🇳",
-    education: "Computer Science Engineer @ JACSICE",
-    cgpa: "8.21/10.0",
-    experience: "Multiple Tech Internships",
-    passion: "Creating Digital Experiences",
-    motto: "Code • Create • Innovate"
+  name: "George Jeron M",
+  role: "Full Stack Developer · GenAI Engineer",
+  education: "B.E. Computer Science (2025) — CGPA 8.21",
+  company: "10xScale.AI, Hyderabad",
+  location: "India 🇮🇳",
+  focus: ["LLM Integration", "Streaming AI UIs", "Chrome Extensions", "React Native"],
+  currentlyBuilding: ["ResumePilot", "CareerPilot", "FlexUI"],
+  currentlyLearning: ["System Design", "RAG Pipelines", "TypeScript", "Next.js"],
+  funFact: "I taught a Chrome extension to fill job applications using fuzzy matching + LLMs 🤯",
+  askMeAbout: ["React", "Prompt Engineering", "REST APIs", "Redux / TanStack Query"],
 };
 ```
 
-</td>
-<td width="50%">
+---
 
-### 🚀 Current Status
-```yaml
-🔭 Building: AI-powered web applications
-🌱 Learning: Advanced React patterns, AI/ML
-💡 Exploring: Next.js, TypeScript, Cloud Tech
-🎯 Goal: Becoming a Tech Lead
-📧 Reach me: georgejeron59@gmail.com
-⚡ Fun fact: I debug faster than I decide lunch!
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**AI & Integrations**
+
+![LLMs](https://img.shields.io/badge/LLM_Integration-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge)
+![Streaming](https://img.shields.io/badge/Streaming_AI_Responses-00C853?style=for-the-badge)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+> 👇 Click any project to expand the details.
+
+<details open>
+<summary><b>📄 ResumePilot — AI-Powered Resume Builder</b></summary>
+<br/>
+
+`React.js` `React Native` `Redux` `TanStack Query` `Generative AI` `LLMs`
+
+Generates and tailors resumes to a job description by matching resume content against JD requirements.
+
+- 🎨 **30+ resume templates** with dynamic rendering and customizable layouts
+- 🤖 **GenAI API** that augments predefined prompts, calls LLMs, and converts responses into structured output
+- 💬 **Streaming AI chatbot UI** — create and edit resume content conversationally, in real time
+- ⚡ **Redux + TanStack Query** for state management and efficient data fetching
+- 📱 Web (React.js) + Mobile (React Native)
+
+```mermaid
+flowchart LR
+    A[User Prompt / Job Description] --> B[Prompt Augmentation Layer]
+    B --> C[LLM]
+    C --> D[Structured Output Parser]
+    D --> E[Resume Template Engine<br/>30+ templates]
+    E --> F[Live Preview / Export]
+    C -. streaming .-> G[Chatbot UI]
 ```
 
-</td>
-</tr>
-</table>
+</details>
 
-<!-- Animated coding gif -->
+<details>
+<summary><b>🧭 CareerPilot — AI Job Matching & Auto-Apply Platform</b></summary>
+<br/>
+
+`React.js` `Tailwind CSS` `Chrome Extension` `Generative AI` `LLMs`
+
+Matches users with relevant jobs, auto-fills applications, and tracks progress.
+
+- 🧩 **Chrome extension** that extracts form fields and fills applications automatically
+- 🔍 **Hybrid filling engine:** fuzzy matching first → LLM fallback for fields it can't resolve
+- 📑 Resume parsing + dynamic profile data updates
+- 📊 Application progress tracking dashboard
+
+```mermaid
+flowchart TD
+    A[Job Application Form] --> B[Extension extracts fields]
+    B --> C{Fuzzy match against<br/>profile + resume?}
+    C -- Yes --> D[Fill field]
+    C -- No --> E[LLM generates contextual answer]
+    E --> D
+    D --> F[Submit & track progress]
+```
+
+</details>
+
+<details>
+<summary><b>🏙️ Smart Sync — Urban Complaint Management System</b></summary>
+<br/>
+
+`Node.js` `Express.js` `MongoDB` `Twilio` `OpenStreetMap` `JWT`
+
+- 🔐 JWT + bcrypt auth with **Twilio OTP** verification
+- 📲 Twilio notifications on every complaint status change
+- 🗺️ Map-based location picking via **OpenStreetMap API**
+- 🚨 **Priority-based scheduling** so critical issues surface first
+- 🛡️ **RBAC** for different user roles
+- 📦 Scalable REST APIs with status tracking and file uploads
+
+</details>
+
+<details>
+<summary><b>🗳️ Voting Application — Used in real elections</b></summary>
+<br/>
+
+`JavaScript` `PHP`
+
+- Built from scratch and **deployed in real elections at Providence College for Women, Connor**
+- Secure voting logic, candidate management, live vote count
+- Session-based controls to prevent duplicate votes
+
+</details>
+
+<details>
+<summary><b>🎛️ FlexUI — React Component Registry (Open Source)</b></summary>
+<br/>
+
+`React` `shadcn/ui` `Next.js` `Vite`
+
+- 150+ reusable UI components
+- One-command installation system
+- Works with Next.js and Vite
+- 🔗 **[Live Demo](https://flex-ui-wine.vercel.app)**
+
+</details>
+
+---
+
+## 💼 Experience
+
+| Role | Company | What I did |
+|------|---------|-----------|
+| **Developer** | 10xScale.AI · Hyderabad | React UIs, Redux/Context state, REST API integration, browser extension development, reusable component architecture |
+| **Full Stack Intern** | Corizo · Bangalore (Remote) | Node.js/Express apps, responsive UIs, backend integration |
+
+---
+
+## 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="600" alt="Coding Animation"/>
-</div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
-## 🛠️ Technology Arsenal
+<br/>
 
-<div align="center">
+<img src="https://streak-stats.demolab.com/?user=GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
 
-### 🎨 Frontend Mastery
-<img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,tailwind,figma&theme=dark" alt="Frontend Skills"/>
+<br/>
 
-### ⚙️ Backend & Databases  
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,mongodb,mysql,firebase&theme=dark" alt="Backend Skills"/>
-
-### 🧠 Languages & Tools
-<img src="https://skillicons.dev/icons?i=python,java,c,git,vscode,github,vercel&theme=dark" alt="Languages and Tools"/>
-
-### 🚀 Learning & Exploring
-<img src="https://skillicons.dev/icons?i=typescript,nextjs,docker,redux,graphql&theme=dark" alt="Learning"/>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 💼 Professional Journey
-
-<div align="center">
-
-### 🏢 Industry Experience
-
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/10xScale.Ai-Probationary%20Developer-FF6B35?style=for-the-badge&logo=react&logoColor=white"/><br>
-<sub><b>🏙️ Hyderabad</b></sub><br>
-<sub>React.js Expertise & Dynamic UI Development</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/ICANio-React.JS%20Developer-61DAFB?style=for-the-badge&logo=react&logoColor=white"/><br>
-<sub><b>🏞️ Tamil Nadu</b></sub><br>
-<sub>Full-stack Project Development</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/Corizo-Full%20Stack%20Intern-4CAF50?style=for-the-badge&logo=nodejs&logoColor=white"/><br>
-<sub><b>🌆 Bangalore</b></sub><br>
-<sub>MERN Stack & Complete Web Solutions</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🚀 Featured Digital Creations
-
-<div align="center">
-
-### 🎨 Project Portfolio
-
-<table>
-<tr>
-<td width="50%">
-
-#### 🤖 AI Resume Builder
-<img src="https://img.shields.io/badge/React.js-20232A?style=flat&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white"/>
-
-- 🎯 **Real-time AI optimization** of resumes
-- 🧠 **OpenAI API integration** for smart suggestions  
-- ⚡ **Component reusability** & form validation
-- 🎨 **Modern UI/UX** design patterns
-
-</td>
-<td width="50%">
-
-#### 🗳️ Digital Voting Platform
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white"/>
-
-- 🏛️ **Live deployment** at Providence College
-- 🔐 **Secure voting system** with authentication
-- 📊 **Real-time vote counting** & management
-- 👥 **Candidate management** dashboard
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### 📚 Smart Library System
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white"/>
-
-- 📖 **Complete library management** solution
-- 📱 **SMS alerts** via Twilio API integration
-- ⏰ **Automated reminders** for due dates
-- 💾 **Database optimization** for performance
-
-</td>
-<td width="50%">
-
-#### 🛒 E-Commerce Platform
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
-
-- 🏪 **Full-featured marketplace** with MERN stack
-- 👤 **User authentication** & authorization
-- 🛒 **Shopping cart** & payment integration
-- 👨‍💼 **Admin dashboard** with analytics
-
-</td>
-</tr>
-</table>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 📊 GitHub Analytics Hub
+### 🏆 Trophies
 
 <div align="center">
 
-### 🔥 Performance Metrics
-
-<img height="200em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Geojero&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="200em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Geojero&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-### ⚡ Contribution Streak
-<img src="https://streak-stats.demolab.com/?user=Geojero&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
-
-
-## 🏆 Achievement Showcase
-
-<div align="center">
-
-### 🎓 Academic Excellence
-<table>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/CGPA-8.21%2F10-gold?style=for-the-badge&logo=academia&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Higher%20Secondary-89%25-success?style=for-the-badge&logo=graduation-cap&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Secondary-88%25-blue?style=for-the-badge&logo=school&logoColor=white"/></td>
-</tr>
-</table>
-
-### 🏅 Recognition & Leadership
-<img src="https://img.shields.io/badge/NMMS%20Scholar-2017-FF6B35?style=for-the-badge&logo=award&logoColor=white"/>
-<img src="https://img.shields.io/badge/TRUST%20Qualified-2018-4CAF50?style=for-the-badge&logo=trophy&logoColor=white"/>
-<img src="https://img.shields.io/badge/NTSE%20Participant-2019-2196F3?style=for-the-badge&logo=medal&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/College%20Ambassador-Naan%20Mudhalvan-9C27B0?style=for-the-badge&logo=leadership&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSI%20Secretary-CS%20Department-FF5722?style=for-the-badge&logo=organization&logoColor=white"/>
-
-### 🚀 Hackathon Performance
-<img src="https://img.shields.io/badge/FEAR%20Hackathon-TOP%2010-E91E63?style=for-the-badge&logo=code&logoColor=white"/>
+[![trophy](https://github-profile-trophy.vercel.app/?username=GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+---
 
-## 🌐 Digital Presence & Contact
-
-<div align="center">
-
-### 🤝 Let's Connect & Collaborate
-
-<table>
-<tr>
-<td align="center">
-<a href="https://www.linkedin.com/in/george-jeron-m-/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5"/>
-</a><br>
-<sub><b>Professional Network</b></sub>
-</td>
-<td align="center">
-<a href="https://github.com/Geojero">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717"/>
-</a><br>
-<sub><b>Code Repository</b></sub>
-</td>
-<td align="center">
-<a href="mailto:georgejeron59@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836"/>
-</a><br>
-<sub><b>Direct Communication</b></sub>
-</td>
-<td align="center">
-<a href="tel:+917604917204">
-<img src="https://img.shields.io/badge/Phone-Call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366"/>
-</a><br>
-<sub><b>+91-7604917204</b></sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 💡 Innovation Mindset
+## 🐍 Contribution Snake
 
 <div align="center">
 
-### 🎯 Current Focus Areas
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1500&color=00D4FF&background=00000000&center=true&vCenter=true&width=1000&lines=%E2%9C%85+Mastering+Advanced+React+Patterns+%26+Hooks;%E2%9C%85+Building+Scalable+Full-Stack+Applications;%E2%9C%85+Integrating+AI%2FML+into+Web+Development;%E2%9C%85+Contributing+to+Open+Source+Projects;%E2%9C%85+Learning+Cloud-Native+Technologies;%E2%9C%85+Preparing+for+Tech+Industry+Leadership" alt="Focus Areas"/>
-
-### 📚 Development Philosophy
-> *"Great digital experiences are born from the intersection of **creativity**, **technology**, and **user empathy**. Every line of code should serve a purpose, every feature should solve a problem, and every project should make the world a little bit better."*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake.svg" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake.svg" />
+</picture>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+---
 
+## 🎯 Milestones
+
+- 🏅 Top 5 Finalist — **FAER Hackathon**
+- 🎓 NMMS Scholarship Holder (2017)
+- ✅ TRUST Exam Qualified (2018)
+- 🧪 NTSE Participant (2019)
+- 🌟 Brand Ambassador, *Naan Muthalvan* · Secretary, CSI Chapter @ JACSI College
+
+---
+
+## 🎮 Interactive Corner
+
+<details>
+<summary>💡 <b>Random dev quote</b></summary>
+<br/>
 
 <div align="center">
-
-### 💭 Developer Quote of the Day
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20best%20error%20message%20is%20the%20one%20that%20never%20shows%20up&author=Thomas%20Fuchs"/>
-
-
-
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</details>
 
+<details>
+<summary>🤔 <b>How I build AI features (click to see my workflow)</b></summary>
+<br/>
 
+```python
+def build_ai_feature(idea):
+    prompt   = augment(idea, context=user_data)   # prompt engineering
+    stream   = llm.stream(prompt)                 # streaming responses
+    result   = parse_structured(stream)           # JSON / schema output
+    return validate(result) or fallback_to_rules()  # fuzzy match safety net
+```
 
-<!-- Footer with animated background -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer&text=Let's%20Build%20The%20Future%20Together!&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=70"/>
-</div>
+</details>
 
+<details>
+<summary>🧠 <b>My daily stack in one command</b></summary>
+<br/>
+
+```bash
+$ npx create-vite@latest my-app --template react
+$ npm i redux @reduxjs/toolkit @tanstack/react-query tailwindcss
+$ npm run dev   # ☕ + 🎧 + ✨
+```
+
+</details>
 
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&pause=1000&color=00D4FF&background=00000000&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+my+digital+space!;Let's+create+something+amazing+together!;The+future+is+built+one+commit+at+a+time!" alt="Footer Message"/>
+
+### 📫 Let's connect
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:georgejeron59@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GITHUB_USERNAME)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
+
 </div>
