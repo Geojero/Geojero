@@ -274,12 +274,88 @@ $ npm run dev   # ☕ + 🎧 + ✨
 ### 🏆 Trophies
 <img src="https://github-profile-trophy.vercel.app/?username=Geojero&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7"/>
 
-### 🐍 Contribution Snake
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## 🕹️ Contribution Arcade
+
+> My contribution graph, turned into games. **Click a game to play it** 👇
+
+<div align="center">
+
+### 🐍 Snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/github-snake.svg" />
   <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Geojero/Geojero/output/github-snake.svg" />
 </picture>
+
+</div>
+
+<details>
+<summary><b>👻 Pac-Man — ghosts chase, contributions get eaten</b></summary>
+<br>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Geojero/Geojero/output/pacman-contribution-graph.svg">
+</picture>
+</div>
+</details>
+
+<details>
+<summary><b>🚀 Galaga — a fighter ship shoots my contribution grid</b></summary>
+<br>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/galaga-contribution-graph.svg">
+  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/Geojero/Geojero/output/galaga-contribution-graph.svg">
+</picture>
+</div>
+</details>
+
+<details>
+<summary><b>🧱 Breakout — a ball smashes my contribution bricks</b></summary>
+<br>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/breakout-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/breakout-contribution-graph.svg">
+  <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/Geojero/Geojero/output/breakout-contribution-graph.svg">
+</picture>
+</div>
+</details>
+
+<details>
+<summary><b>💣 Bomberman — two bombers blast the graph</b></summary>
+<br>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/bomberman-contribution-graph.svg">
+  <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/Geojero/Geojero/output/bomberman-contribution-graph.svg">
+</picture>
+</div>
+</details>
+
+<details>
+<summary><b>💠 Minesweeper — a solver clears my graph</b></summary>
+<br>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/minesweeper-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geojero/Geojero/output/minesweeper-contribution-graph.svg">
+  <img alt="minesweeper contribution graph" src="https://raw.githubusercontent.com/Geojero/Geojero/output/minesweeper-contribution-graph.svg">
+</picture>
+</div>
+</details>
+
+<div align="center">
+
+🎮 [Try the games live in your browser](https://abozanona.github.io/pacman-contribution-graph/)
 
 </div>
 
